@@ -17,12 +17,12 @@ const config: Config = {
   },
 
   // Production URL of your site
-  url: 'https://hnvs-jlpr.github.io',
+  url: 'https://operam1995-spec.github.io',
   // Pathname under which your site is served (GitHub Pages: /<repo-name>/)
   baseUrl: '/stuff/',
 
   // GitHub Pages deployment config
-  organizationName: 'hnvs-jlpr', // GitHub user/org name
+  organizationName: 'operam1995-spec', // GitHub user/org name
   projectName: 'stuff', // Repo name
   deploymentBranch: 'gh-pages',
   trailingSlash: false,
@@ -130,7 +130,7 @@ const config: Config = {
             {
               // Plain HTML file in static/feedback/ (full https address, so the broken-link check skips it)
               label: 'Feedback',
-              href: 'https://hnvs-jlpr.github.io/stuff/feedback/feedback-form.html',
+              href: 'https://operam1995-spec.github.io/stuff/feedback/feedback-form.html',
             },
           ],
         },
